@@ -15,33 +15,35 @@
   .t{font-size:1.3rem;font-weight:700;margin-bottom:6px;}
   .d{line-height:1.55;font-size:.95rem;}
   .go{display:inline-block;margin-top:12px;background:#F2876F;color:#fff;border-radius:999px;padding:6px 16px;font-weight:700;font-size:.9rem;}
-  footer{margin-top:32px;font-size:.8rem;color:#7a9c8f;text-align:center;}
-  .stats{display:flex;gap:10px;margin:0 0 24px;}
+  footer{margin-top:20px;font-size:.8rem;color:#7a9c8f;text-align:center;}
+  .stats{display:flex;gap:10px;margin:32px 0 8px;}
   .stat{flex:1;background:#fff;border-radius:16px;padding:12px 8px;text-align:center;box-shadow:0 2px 0 #e8dfcc;}
   .stat b{display:block;font-size:1.4rem;color:#F2876F;}
   .stat span{font-size:.8rem;color:#4d7d6b;}
-  .plays{display:inline-block;margin-left:10px;font-size:.85rem;color:#4d7d6b;}
+  .per{text-align:center;font-size:.8rem;color:#4d7d6b;margin:0;}
+  .per b{color:#F2876F;}
 </style>
 </head>
 <body>
 <main>
   <h1>🌏 氣候變遷 × 永續飲食</h1>
   <p class="lead">課堂互動遊戲，用手機打開就能玩。</p>
-  <div class="stats">
-    <div class="stat"><b id="sViews">—</b><span>瀏覽人次</span></div>
-    <div class="stat"><b id="sPlays">—</b><span>玩遊戲人次</span></div>
-  </div>
   <a class="card main" href="earth/">
     <div class="t">🔥 地球退燒大作戰</div>
     <div class="d">雨林保衛戰、打開籠子救動物、碳足跡大 PK 三個關卡，加上刮刮樂，一起把地球溫度降下來。</div>
-    <span class="go">開始玩 →</span><span class="plays">已玩 <b id="pEarth">—</b> 次</span>
+    <span class="go">開始玩 →</span>
   </a>
   <a class="card" href="veggie/">
     <div class="t">🥗 蔬食轉運站</div>
     <div class="d">五個餐點站與營養 PK，翻卡認識蔬食的碳足跡與營養知識。</div>
-    <span class="go">開始玩 →</span><span class="plays">已玩 <b id="pVeggie">—</b> 次</span>
+    <span class="go">開始玩 →</span>
   </a>
-  <footer>VFA 台灣動物公投行動協會</footer>
+  <div class="stats">
+    <div class="stat"><b id="sViews">—</b><span>瀏覽人次</span></div>
+    <div class="stat"><b id="sPlays">—</b><span>玩遊戲人次</span></div>
+  </div>
+  <p class="per">地球退燒大作戰 已玩 <b id="pEarth">—</b> 次 ｜ 蔬食轉運站 已玩 <b id="pVeggie">—</b> 次</p>
+  <footer>由 環教講師 丁姿文 與AI協作</footer>
 </main>
 <script>
 /* 瀏覽與遊玩人次統計（Abacus 免費計數服務）：瀏覽人次＝首頁＋兩款遊戲頁的開啟次數，玩遊戲人次＝按下開始的次數 */
